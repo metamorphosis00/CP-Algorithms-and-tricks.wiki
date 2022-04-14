@@ -1,0 +1,1 @@
+Welcome to the CP-Algorithms-and-tricks wiki!
