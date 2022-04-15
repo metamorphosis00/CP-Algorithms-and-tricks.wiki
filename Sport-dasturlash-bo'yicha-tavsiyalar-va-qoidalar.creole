@@ -8,4 +8,8 @@ Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
       harakat qiling
     ** Masala shartini noto'g'ri tushunish
     ** Masalaga ortiqcha qiyin g'oya o'ylash, dastlab oddiyroq yoki aniqroq g'oyalarni sinab ko'rish foyda berishi mumkin
+    ** Realizatsiya uchun ko'p vaqt ketishi
+# O'zingiz uchun oldindan yozilgan algoritmlar kodlaridan(prewritten code) foydalanishingiz maqsadga muvofiq, bu orqali vaqtingizni tejaysiz. Codeforcesda uchinchi tomon ishlab chiqqan kodlardan foydalanishga ruhsat etilgan agar u contestdan oldin e'lon qilingan bo'lsa 
+# Codeforces tezligidan foydalanish. CF serverlari ancha kuchli shuning uchun optimal bo'lmagan yechimlar ham o'tish mumkin(masalan 10^8 sikl 1 soniyada). Kodingiz tezligini CF ni o'zida ishlatib katta testlarda sinab ko'ring Custom Invocation bo'limida.
+# Ketma ketliklar uchun masalalarda https://oeis.org/ saytidan foydalanishingiz mumkin, lekin bu uncha aktual emas bunday turdagi masalalar kam uchraydi
 
