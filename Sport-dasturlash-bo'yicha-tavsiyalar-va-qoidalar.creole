@@ -10,7 +10,9 @@ Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
     ** Masalaga ortiqcha qiyin g'oya o'ylash, dastlab oddiyroq yoki aniqroq g'oyalarni sinab ko'rish foyda berishi mumkin
     ** Realizatsiya uchun ko'p vaqt ketishi
 # Agar masala(lar) uchun g'oya kelmasa yoki masalaning oz qismini o'ylab topish kerak bo'lsa 4-5 daqiqa tanaffus qilish foydali bo'lishi mumkin. Tanaffus vaqtida masalalar haqida o'ylamang standings ko'rishingiz, ichimlik ichib o'tirishingiz, xonada aylanishingiz mumkin. Bu orqali masalalar haqida orqa fonda o'ylaysiz.
+# Osonroq qilib belgilangan masalalar(CF A,B Atcoder A,B) uchun oddiy yoki intuitiv(tahminiy) g'oya o'ylash ularni tez ishlashga yordam berishi mumkin. Masalan bu A masala demak javob massiv elementlari yig'indisi bo'lishi mumkin yoki ikki sonning ko'paytmasi
 # O'zingiz uchun oldindan yozilgan algoritmlar kodlaridan(prewritten code) foydalanishingiz maqsadga muvofiq, bu orqali vaqtingizni tejaysiz. Codeforcesda uchinchi tomon ishlab chiqqan kodlardan foydalanishga ruhsat etilgan agar u contestdan oldin e'lon qilingan bo'lsa 
 # Codeforces tezligidan foydalanish. CF serverlari ancha kuchli shuning uchun optimal bo'lmagan yechimlar ham o'tish mumkin(masalan 10^8 sikl 1 soniyada). Kodingiz tezligini CF ni o'zida ishlatib katta testlarda sinab ko'ring Custom Invocation bo'limida.
+# Ko'p contestlarga qatnashish teskari effekt berishi mumkin, ya'ni foyda o'rniga zarar. Chunki bu holatda faqat o'zlarimiz biladigan masalalarni ishlaymiz, contest masalalarini doreshivaniya(upsolving) ya'ni contest davomida ishlolmagan masalalarimizni ishlashga vaqt bo'lmasligi mumkin. Xafta davomida 2 contest norma deb olishingiz mumkin.????
 # Ketma ketliklar uchun masalalarda https://oeis.org/ saytidan foydalanishingiz mumkin, lekin bu uncha aktual emas bunday turdagi masalalar kam uchraydi
 
