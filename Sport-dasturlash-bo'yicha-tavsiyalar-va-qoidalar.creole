@@ -1,3 +1,5 @@
+**Izoh. ** **//Quyidagi tavsiyalar va qoidalar masalalar ishlash bo'yicha yetarlicha tayyorgarlik(practice, praktika,amaliy jihatdan) ko'rsangiz va nazariy jihatdan(algoritmlar, metodlar) bo'yicha bilimlar olib borsangiz foyda berishi mumkin. Faqat strategiya yoki tavsiyalar natijaga erishish uchun yetarli emas.//**
+----
 Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
 # Qiyin masalalardan qo'rqmaslik, bunday masalalarni iloji boricha yechishga harakat qilish(o'ylab ko'rish?ishlay olmayman deb o'ylamaslik?)
 # Agar bitta masala ustida ko'proq aytaylik 15-20 daqiqa davomida o'ylangandan so'ng go'ya kelmasa yoki boshqa sabablarga ko'ra ishlanmasa(koddagi xatolik va hokazo?) keyingi masalaga o'tish va keyinchalik qaytish
@@ -5,14 +7,15 @@ Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
 # Masala yechishda vaqtni ko'p sarf qilishga olib keladigan sabablar(ulardan saqlanish kerak?):
     **  Masalaga g'oya kelmasligi(3 punktga qarang?)
     **  Noto'gri g'oya kelishi va ayniqsa noto'g'ri g'oyaga kod yozish. G'oyangiz to'g'riligi haqida ozroq bo'lsa ham o'ylab ko'ring, anti testlar topishga 
-      harakat qiling
+      harakat qiling. Shuningdek o'ylab topgan g'oyangizni berilgan testlarda(sample test) qanday natija chiqishini hisoblashingiz foyda berishi mumkin.
     ** Masala shartini noto'g'ri tushunish
     ** Masalaga ortiqcha qiyin g'oya o'ylash, dastlab oddiyroq yoki aniqroq g'oyalarni sinab ko'rish foyda berishi mumkin
-    ** Realizatsiya uchun ko'p vaqt ketishi
+    ** Realizatsiya uchun ko'p vaqt ketishi. Realizatsiyani oddiylashtirishga ortiqcha harakat ham zararli bo'lishi mumkin ko'p holatlarda hayolingizga kelganini yozish to'griroq
 # Agar masala(lar) uchun g'oya kelmasa yoki masalaning oz qismini o'ylab topish kerak bo'lsa 4-5 daqiqa tanaffus qilish foydali bo'lishi mumkin. Tanaffus vaqtida masalalar haqida o'ylamang standings ko'rishingiz, ichimlik ichib o'tirishingiz, xonada aylanishingiz mumkin. Bu orqali masalalar haqida orqa fonda o'ylaysiz.
 # Osonroq qilib belgilangan masalalar(CF A,B Atcoder A,B) uchun oddiy yoki intuitiv(tahminiy) g'oya o'ylash ularni tez ishlashga yordam berishi mumkin. Masalan bu A masala demak javob massiv elementlari yig'indisi bo'lishi mumkin yoki ikki sonning ko'paytmasi
 # O'zingiz uchun oldindan yozilgan algoritmlar kodlaridan(prewritten code) foydalanishingiz maqsadga muvofiq, bu orqali vaqtingizni tejaysiz. Codeforcesda uchinchi tomon ishlab chiqqan kodlardan foydalanishga ruhsat etilgan agar u contestdan oldin e'lon qilingan bo'lsa 
 # Codeforces tezligidan foydalanish. CF serverlari ancha kuchli shuning uchun optimal bo'lmagan yechimlar ham o'tish mumkin(masalan 10^8 sikl 1 soniyada). Kodingiz tezligini CF ni o'zida ishlatib katta testlarda sinab ko'ring Custom Invocation bo'limida.
 # Ko'p contestlarga qatnashish teskari effekt berishi mumkin, ya'ni foyda o'rniga zarar. Chunki bu holatda faqat o'zlarimiz biladigan masalalarni ishlaymiz, contest masalalarini doreshivaniya(upsolving) ya'ni contest davomida ishlolmagan masalalarimizni ishlashga vaqt bo'lmasligi mumkin. Xafta davomida 2 contest norma deb olishingiz mumkin.????
+# Contest qatnashadigan kuningiz o'zingizni ortiqcha charchatmaganingiz maqul, qiyin masalalar yoki umuman masala ishlamaslik maqsadga muvofiq. Toliqish natijangizga salbiy ta'sir ko'rsatishi mumkin.
 # Ketma ketliklar uchun masalalarda https://oeis.org/ saytidan foydalanishingiz mumkin, lekin bu uncha aktual emas bunday turdagi masalalar kam uchraydi
 
