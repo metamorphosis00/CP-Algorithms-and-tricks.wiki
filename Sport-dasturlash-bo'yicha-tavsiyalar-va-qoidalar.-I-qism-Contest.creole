@@ -2,7 +2,7 @@
 ----
 Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
 # Qiyin masalalardan qo'rqmaslik, bunday masalalarni iloji boricha yechishga harakat qilish(o'ylab ko'rish?ishlay olmayman deb o'ylamaslik?)
-# Masalalarni shoshmasdan "sekin" ishlash(use Passive slow thinking). Masalani yechganda tez fikrlashga harakat qilish, shoshilish masalani tez ishlash degani emas, iloji boricha shoshmasdan o'ylanib qatnashish kerak.
+# Masalalarni shoshmasdan "sekin" ishlash(use Passive slow thinking). Masalani yechganda tez fikrlashga harakat qilish, shoshilish masalani tez ishlash degani emas, iloji boricha shoshmasdan o'ylanib qatnashish kerak.(//think about?:slowly digging deeper to problem?//)
 # Agar bitta masala ustida ko'proq aytaylik 15-20 daqiqa davomida o'ylangandan so'ng go'ya kelmasa yoki boshqa sabablarga ko'ra ishlanmasa(koddagi xatolik va hokazo?) keyingi masalaga o'tish va keyinchalik qaytish
 # Nimadir qilish hech nima qilmagandan yaxshiroq(try Brute force? Random idea? Read problem again? Try harder?)
 # Masala yechishda vaqtni ko'p sarf qilishga olib keladigan sabablar(ulardan saqlanish kerak?):
