@@ -1,3 +1,9 @@
+**Eslatma: //nima qilsang ham baribir foydasi yo'q, qobiliyat omad hammasini hal qiladi, harakat natijaga teng emas, o'sish tafakkuri(growth mindset) afsona//**
+
+**Xulosa: //bekorga harakat qilyapsan//**
+
+----
+
 **Izoh. ** **//Quyidagi tavsiyalar va qoidalar masalalar ishlash bo'yicha yetarlicha tayyorgarlik(practice, praktika,amaliy jihatdan) ko'rsangiz va nazariy jihatdan(algoritmlar, metodlar) bo'yicha bilimlar olib borsangiz foyda berishi mumkin. Faqat strategiya yoki tavsiyalar natijaga erishish uchun yetarli emas.//**
 ----
 Contest vaqtidagi qoidalar(ko'proq codeforces, atcoder saytlariga mos keladi):
